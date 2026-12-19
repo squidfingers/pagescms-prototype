@@ -6,8 +6,8 @@ main:
     pageRef: /blog/
     weight: 2
   - name: About
-    pageRef: /about/
+    pageRef: /pages/about
     weight: 3
   - name: Contact
-    pageRef: /contact/
+    pageRef: /pages/contact
     weight: 4

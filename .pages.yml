@@ -138,7 +138,8 @@ content:
             type: string
             required: true
           - name: pageRef
-            label: URL
+            label: Page Path
+            description: "Path to the content file, without .md (e.g. /pages/about, /blog/)"
             type: string
             required: true
           - name: weight
