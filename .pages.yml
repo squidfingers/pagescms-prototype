@@ -29,6 +29,35 @@ content:
           - name: components
             component: components
 
+  # Pages
+  - name: pages
+    label: Pages
+    type: collection
+    path: content/pages
+    exclude:
+      - _index.md
+    filename: "{primary}.md"
+    view:
+      fields: [title]
+      primary: title
+      sort: [title]
+      default:
+        sort: title
+        order: asc
+    fields:
+      - name: title
+        component: pageTitle
+      - name: description
+        component: pageDescription
+      - name: params
+        label: Page
+        type: object
+        fields:
+          - name: pageHeader
+            component: pageHeader
+          - name: components
+            component: components
+
   # Blog
   - name: blog
     label: Blog

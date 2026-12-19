@@ -5,3 +5,6 @@ main:
   - name: Blog
     pageRef: /blog/
     weight: 2
+  - name: About
+    pageRef: /about/
+    weight: 3
