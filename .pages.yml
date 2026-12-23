@@ -199,7 +199,7 @@ components:
         list:
           collapsible:
             collapsed: true
-            summary: "Details #{index}"
+            summary: "{summary}"
         fields:
           - name: summary
             label: Summary
