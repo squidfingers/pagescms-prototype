@@ -40,8 +40,8 @@ params:
     - type: cards
       cardlist:
         - card:
+            image: /media/image.jpg
             heading: Card 1
-            description: Card description goes here.
             content: |-
               This is the card content. It can contain any HTML.
             footer:
@@ -57,6 +57,7 @@ params:
                   style: ghost
                   variant: secondary
         - card:
+            image: /media/image.jpg
             heading: Card 2
             content: |-
               This is the card content. It can contain any HTML.

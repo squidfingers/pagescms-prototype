@@ -2,14 +2,12 @@
 {{ $params := .params }}
 
 <article class="card">
-  {{ if or $params.heading  $params.description }}
+  {{ with $params.image }}
+    <img class="card-image" src="{{ . | relURL }}" alt="{{ $params.imageAlt }}" loading="lazy">
+  {{ end }}
+  {{ with $params.heading }}
     <header>
-      {{ with $params.heading }}
-        <h3>{{ . }}</h3>
-      {{ end }}
-      {{ with $params.description }}
-        <p>{{ . }}</p>
-      {{ end }}
+      <h3>{{ . }}</h3>
     </header>
   {{ end }}
   {{ with $params.content }}
