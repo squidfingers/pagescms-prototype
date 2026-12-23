@@ -168,6 +168,9 @@ components:
   pageHeader:
     label: Page Header
     type: object
+    collapsible:
+      collapsed: true
+      summary: "{fields.heading}"
     fields:
       - name: enabled
         label: Enabled
