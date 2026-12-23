@@ -131,7 +131,7 @@ content:
         list:
           collapsible:
             collapsed: true
-            summary: "#{index} {name}"
+            summary: "{name}"
         fields:
           - name: name
             label: Name
