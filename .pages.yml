@@ -131,7 +131,7 @@ content:
         list:
           collapsible:
             collapsed: true
-            summary: "Menu Item #{index}"
+            summary: "#{index} {name}"
         fields:
           - name: name
             label: Name
