@@ -313,6 +313,20 @@ components:
       - name: content
         label: Content
         type: rich-text
+        options:
+          # Keep Hugo shortcodes ({{< ... >}} and {{% ... %}}) intact in the editor
+          preserve:
+            - hugo-shortcodes
+          # Type "/" in the editor to insert one of these
+          snippets:
+            - label: Button
+              source: |
+                {{< button text="Learn more" url="/" variant="primary" >}}
+            - label: Alert
+              source: |
+                {{< alert variant="warning" >}}
+                Your **message** here.
+                {{< /alert >}}
 
   # heading
   heading:

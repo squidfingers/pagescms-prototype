@@ -1,0 +1,5 @@
+{{- $params := dict
+  "variant" (.Get "variant")
+  "content" (trim .Inner "\n")
+-}}
+{{ partial "components/alert" (dict "page" .Page "params" $params) }}

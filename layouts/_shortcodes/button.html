@@ -1,0 +1,8 @@
+{{- $params := dict
+  "text" (.Get "text")
+  "url" (.Get "url" | default "#")
+  "variant" (.Get "variant")
+  "style" (.Get "style")
+  "size" (.Get "size")
+-}}
+{{ partial "components/button" (dict "page" .Page "params" $params) }}
